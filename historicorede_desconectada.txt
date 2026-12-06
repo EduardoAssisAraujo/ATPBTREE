@@ -1,0 +1,6 @@
+Conexao 4-5 Custo: 5
+Grupos independentes restantes: 5
+Conexao 1-2 Custo: 10
+Grupos independentes restantes: 4
+Conexao 2-3 Custo: 20
+Grupos independentes restantes: 3
